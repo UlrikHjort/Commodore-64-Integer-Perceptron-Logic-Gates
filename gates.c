@@ -1,5 +1,5 @@
 /***************************************************************************
-;                Commodore 64 Integer Perceptron Logic Gates
+;          Commodore 64 Integer Perceptron Logic Gates
 ;
 ;           Copyright (C) 2026 By Ulrik Hørlyk Hjort
 ;
